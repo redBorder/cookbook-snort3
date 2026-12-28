@@ -268,7 +268,7 @@ search_engine = { search_method = 'hyperscan'}
 alert_http = {
     http_endpoint =  "https://http2k.<%= node["redborder"]["cdomain"] %>/rbdata/<%= node["redborder"]["sensor_uuid"] %>/rb_event",
     mac_vendors =   "/etc/macvendors/mac_vendors",
-    verify_ssl =     <%= [false, 'false'].include?(node.dig('redborder', 'http2k', 'insecure')) %>,
+    verify_ssl =     <%= [false, 'false'].include?(node.dig('redborder', 'http2k', 'insecure')) || ::File.exist?("/etc/redborder/manager-tls/http2k.#{node['redborder']['cdomain']}") %>,
     mode =                "bulk",
     bulk_queue_size =      500,
     max_queue_flush_time = 60000,
