@@ -1,6 +1,13 @@
 cookbook-snort3 CHANGELOG
 ===============
 
+## 1.1.5
+
+  - Miguel Negrón
+    - [135fe1b] Merge pull request #32 from redBorder/feature/sbom
+  - manegron
+    - [135fe1b] Generate the SBOM and the vulnerability report of each release
+
 ## 1.1.4
 
   - manegron
