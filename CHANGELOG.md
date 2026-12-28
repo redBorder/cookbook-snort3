@@ -1,6 +1,13 @@
 cookbook-snort3 CHANGELOG
 ===============
 
+## 1.1.6
+
+  - Miguel Negrón
+    - [399cf0f] Merge pull request #33 from redBorder/bugfix/rpm_release
+  - manegron
+    - [399cf0f] Use the same RPM release as the other cookbooks
+
 ## 1.1.5
 
   - Miguel Negrón
