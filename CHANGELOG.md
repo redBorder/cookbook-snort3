@@ -1,6 +1,13 @@
 cookbook-snort3 CHANGELOG
 ===============
 
+## 1.1.7
+
+  - Miguel Negrón
+    - [afca0c8] Merge pull request #34 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [a4305b4] Pin the CI tools and restrict the workflow token
+
 ## 1.1.6
 
   - Miguel Negrón
