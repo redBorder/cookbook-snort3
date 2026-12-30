@@ -1,6 +1,13 @@
 cookbook-snort3 CHANGELOG
 ===============
 
+## 1.1.8
+
+  - Miguel Negrón
+    - [ab8d051] Merge pull request #39 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [e6c23e7] Update the pinned actions to their Node 24 versions
+
 ## 1.1.7
 
   - Miguel Negrón
