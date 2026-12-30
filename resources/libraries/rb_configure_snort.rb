@@ -23,14 +23,6 @@ module Snort3
       args
     end
 
-    def get_output_plugin(node)
-      if node['redborder']['cloud'] == true || node['redborder']['cloud'].to_s == '1'
-        'alert_http'
-      else
-        'alert_kafka'
-      end
-    end
-
     def get_software_bypass(group)
       case group['pfring_sbypass_profile']
       when '1' # connectivity
